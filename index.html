@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, nocache" />
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet" />
+  <meta name="bingbot" content="noindex, nofollow, noarchive" />
+  <meta name="GPTBot" content="noindex, nofollow" />
+  <meta name="CCBot" content="noindex, nofollow" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <script src="./assets/shield.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#04010c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>NolBowling 2.0 | Arcade Neon Bowling</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=acc2026e">
+</head>
+<body>
+<div id="wrap">
+  <div id="stage">
+    <canvas id="c" aria-label="NolBowling Arcade Canvas"></canvas>
+    <div id="crt"></div>
+    <input id="nickInput" class="arcade-input" type="text" maxlength="10" placeholder="TON PSEUDO"
+      autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" enterkeyhint="done"
+      style="top:21.5%;width:72%;max-width:260px;height:42px;border:2px solid #ff00ff;color:#00ffff;font-size:13px;box-shadow:0 0 18px rgba(255,0,255,0.45);">
+    <input id="roomInput" class="arcade-input" type="text" maxlength="4" placeholder="CODE"
+      autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" enterkeyhint="go"
+      style="top:46%;width:52%;max-width:190px;height:46px;border:2px solid #00ffff;color:#ffff00;font-size:18px;box-shadow:0 0 20px rgba(0,255,255,0.45);">
+  </div>
+</div>
+<div id="accountModal" role="dialog" aria-modal="true" aria-label="Compte NolBowling">
+  <div class="acc-card">
+    <div class="acc-head">
+      <div class="acc-title">COMPTE &amp; CLOUD</div>
+      <button type="button" id="accCloseBtn" class="acc-close">FERMER X</button>
+    </div>
+    <div id="accLoggedOut">
+      <div class="acc-tabs">
+        <button type="button" id="accTabLogin" class="acc-tab active">CONNEXION</button>
+        <button type="button" id="accTabReg" class="acc-tab">CREER COMPTE</button>
+      </div>
+      <form id="accAuthForm" autocomplete="off">
+        <div class="acc-field">
+          <label for="accUserInput">IDENTIFIANT (3 A 16 CAR.)</label>
+          <input id="accUserInput" type="text" maxlength="16" placeholder="ex: striker99" autocomplete="username" required>
+        </div>
+        <div class="acc-field">
+          <label for="accPassInput">MOT DE PASSE (6 CAR. MIN)</label>
+          <input id="accPassInput" type="password" minlength="6" maxlength="64" placeholder="••••••••" autocomplete="current-password" required>
+        </div>
+        <div id="accRegNickRow" class="acc-field" style="display:none;">
+          <label for="accRegNickInput">PSEUDO AFFICHE (10 CAR. MAX)</label>
+          <input id="accRegNickInput" type="text" maxlength="10" placeholder="ex: STRIKER">
+        </div>
+        <button type="submit" id="accAuthSubmit" class="acc-btn">SE CONNECTER</button>
+      </form>
+      <p class="acc-note">Aucun e-mail requis. Tes records, boules et succes sont sauvegardes automatiquement dans le cloud.</p>
+    </div>
+    <div id="accLoggedIn" style="display:none;">
+      <div class="acc-badge-box">
+        <div id="accHandleDisplay" class="acc-handle">@compte</div>
+        <div id="accQuickStats" class="acc-stats">CLOUD SYNCHRONISE</div>
+      </div>
+      <form id="accNickForm" autocomplete="off">
+        <div class="acc-field">
+          <label for="accNewNick">CHANGER DE PSEUDO (MAJ CLASSEMENTS)</label>
+          <input id="accNewNick" type="text" maxlength="10" placeholder="NOUVEAU PSEUDO" required>
+        </div>
+        <button type="submit" class="acc-btn">METTRE A JOUR LE PSEUDO</button>
+      </form>
+      <button type="button" id="accSyncNowBtn" class="acc-btn sec">SAUVEGARDER DANS LE CLOUD</button>
+      <button type="button" id="accLogoutBtn" class="acc-btn danger">DECONNEXION</button>
+    </div>
+    <div id="accStatus" class="acc-status"></div>
+  </div>
+</div>
+<script src="js/data.js?v=acc2026eb"></script>
+<script src="js/audio.js"></script>
+<script src="js/balls.js"></script>
+<script src="js/accounts.js?v=acc2026e"></script>
+<script src="js/game.js?v=acc2026e"></script>
+<script data-goatcounter="https://nolbowl.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

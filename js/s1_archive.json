@@ -1,0 +1,169 @@
+{
+    "2":  [
+              {
+                  "nick":  "DIEU35",
+                  "score":  300,
+                  "strikes":  12,
+                  "skin":  7,
+                  "ts":  1795963426116
+              },
+              {
+                  "nick":  "FLO35",
+                  "score":  300,
+                  "strikes":  12,
+                  "skin":  11,
+                  "ts":  1795965558862
+              },
+              {
+                  "nick":  "CHATGPT",
+                  "score":  300,
+                  "strikes":  12,
+                  "skin":  1,
+                  "ts":  1796616624164
+              },
+              {
+                  "nick":  "JOUEUR",
+                  "score":  245,
+                  "strikes":  8,
+                  "skin":  0,
+                  "ts":  1797527426884
+              },
+              {
+                  "nick":  "NOLLANRZH",
+                  "score":  191,
+                  "strikes":  6,
+                  "skin":  11,
+                  "ts":  1796584607478
+              },
+              {
+                  "nick":  "TESTTOP10",
+                  "score":  168,
+                  "strikes":  4,
+                  "skin":  9,
+                  "ts":  1795945826425
+              }
+          ],
+    "1":  [
+              {
+                  "nick":  "FLO35",
+                  "score":  150,
+                  "strikes":  7,
+                  "skin":  11,
+                  "ts":  1795954246484
+              },
+              {
+                  "nick":  "DIEU35",
+                  "score":  150,
+                  "strikes":  7,
+                  "skin":  7,
+                  "ts":  1795956823033
+              },
+              {
+                  "nick":  "CHATGPT",
+                  "score":  150,
+                  "strikes":  7,
+                  "skin":  1,
+                  "ts":  1796616258442
+              },
+              {
+                  "nick":  "NOLLANPHON",
+                  "score":  149,
+                  "strikes":  6,
+                  "skin":  11,
+                  "ts":  1796584178645
+              },
+              {
+                  "nick":  "JOUEUR",
+                  "score":  117,
+                  "strikes":  5,
+                  "skin":  13,
+                  "ts":  1797529234686
+              },
+              {
+                  "nick":  "JOUEUR",
+                  "score":  98,
+                  "strikes":  2,
+                  "skin":  0,
+                  "ts":  1797527514616
+              },
+              {
+                  "nick":  "TESTTOP10",
+                  "score":  78,
+                  "strikes":  3,
+                  "skin":  9,
+                  "ts":  1795945682957
+              }
+          ],
+    "0":  [
+              {
+                  "nick":  "DIEU35",
+                  "score":  11562,
+                  "strikes":  567,
+                  "skin":  7,
+                  "ts":  1796652381220
+              },
+              {
+                  "nick":  "JOUEUR",
+                  "score":  8055,
+                  "strikes":  11,
+                  "skin":  7,
+                  "ts":  1797614746073
+              },
+              {
+                  "nick":  "FLO35",
+                  "score":  5002,
+                  "strikes":  238,
+                  "skin":  11,
+                  "ts":  1796739079782
+              },
+              {
+                  "nick":  "KRIM",
+                  "score":  3376,
+                  "strikes":  9,
+                  "skin":  0,
+                  "ts":  1796667916111
+              },
+              {
+                  "nick":  "JOUEUR",
+                  "score":  3315,
+                  "strikes":  75,
+                  "skin":  12,
+                  "ts":  1795953732173
+              },
+              {
+                  "nick":  "JOUEUR",
+                  "score":  3082,
+                  "strikes":  21,
+                  "skin":  0,
+                  "ts":  1797593855097
+              },
+              {
+                  "nick":  "JOUEUR",
+                  "score":  1297,
+                  "strikes":  12,
+                  "skin":  13,
+                  "ts":  1797529073089
+              },
+              {
+                  "nick":  "JOUEUR",
+                  "score":  1130,
+                  "strikes":  1,
+                  "skin":  0,
+                  "ts":  1797534425168
+              },
+              {
+                  "nick":  "TESTTOP10",
+                  "score":  1103,
+                  "strikes":  18,
+                  "skin":  9,
+                  "ts":  1797359383779
+              },
+              {
+                  "nick":  "JOUEUR",
+                  "score":  560,
+                  "strikes":  5,
+                  "skin":  0,
+                  "ts":  1795948984377
+              }
+          ]
+}
